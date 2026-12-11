@@ -30,7 +30,9 @@ The columns cover customer demographics, subscribed services (phone, internet, a
 telco-churn-ml/
 ├── Data/
 │   └── WA_Fn-UseC_-Telco-Customer-Churn.csv
-├── Figures/                 # Plots and results exported by the notebooks
+├── Figures/                 # Plots exported by the notebooks
+├── Results/
+│   └── model_results.csv    # Test-set metrics for every model
 ├── 01_eda.ipynb             # Exploratory data analysis
 ├── 02_modelling.ipynb       # Cleaning, feature engineering, modelling, evaluation
 ├── requirements.txt
@@ -67,7 +69,7 @@ telco-churn-ml/
    jupyter notebook
    ```
 
-   Open `01_eda.ipynb`, then `02_modelling.ipynb`. In each one, use **Kernel → Restart & Run All**. The notebooks save their figures and the results table to `Figures/`.
+   Open `01_eda.ipynb`, then `02_modelling.ipynb`. In each one, use **Kernel → Restart & Run All**. The notebooks save their figures to `Figures/` and the results table to `Results/`.
 
 ## Methodology
 
@@ -89,7 +91,7 @@ telco-churn-ml/
 
 ## Results
 
-Test-set performance (see `Figures/model_results.csv`):
+Test-set performance (see `Results/model_results.csv`):
 
 | Model | Setting | Accuracy | Precision | Recall | F1 | ROC-AUC |
 |---|---|---|---|---|---|---|
